@@ -1,0 +1,23 @@
+# Local runtime data & secrets (never commit)
+runs/
+freefall-main/runs/
+.freefall/
+freefall-main/.freefall/
+.venv/
+freefall-main/.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.log
+*.sqlite
+*.egg-info/
+.env
+.env.*
+!.env.example
+.scratch/
+.tools/
+.pytest_cache/
+build/
+dist/
+clients/windows/packaging/out/
+.DS_Store
